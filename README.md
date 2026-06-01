@@ -205,13 +205,10 @@ The `counts/` directory already contains pre-computed outputs — you can start 
 
 ## Authors
 
-Raghad Ahmed Alkhateeb 
-
-Bdor Khalid Alharbi
-
-Tala Akram Jad
-
-Lama Mabruk Alkhuzaee
+- Raghad Alkhateeb
+- Bdor Alharbi
+- Tala Akram Jad
+- Lama Alkhuzaee
 
 
-KAUST Bioinformatics Program
+**KAUST Bioinformatics Program**
