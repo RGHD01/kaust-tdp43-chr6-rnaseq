@@ -196,7 +196,7 @@ The `counts/` directory already contains pre-computed outputs — you can start 
 
 > **`gene_counts.tsv`**, **`gene_tpm.tsv`**, **`tx2gene.tsv`**, and all differential expression outputs were regenerated from the same **chr6 workflow**:
 > * `gene_counts.tsv` — produced from the **chr6** Salmon + tximport pipeline 
-> * `gene_tpm.tsv` — produced from the same **chr6** tximport run ✅
+> * `gene_tpm.tsv` — produced from the same **chr6** tximport run 
 > * `tx2gene.tsv` — generated from the **GRCh38 chr6 GTF annotation** 
 > * `deseq2_results_chr6.csv` and `deseq2_sig_chr6.csv` — generated from the corresponding **chr6 gene-level counts** 
 > All count matrices, TPM matrices, transcript-to-gene mappings, and differential expression results are internally consistent and correspond to the chromosome 6 workflow described in this repository.
@@ -205,10 +205,10 @@ The `counts/` directory already contains pre-computed outputs — you can start 
 
 ## Authors
 
-Raghad Ahmed Alkhateeb 
-Bdor Khalid Alharbi
-Tala Akram Jad
-Lama Mabruk Alkhuzaee
+- Raghad Alkhateeb
+- Bdor Alharbi
+- Tala Akram Jad
+- Lama Alkhuzaee
 
 
-KAUST Bioinformatics Program
+**KAUST Bioinformatics Program**
