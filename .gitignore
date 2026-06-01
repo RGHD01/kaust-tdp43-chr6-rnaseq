@@ -1,0 +1,50 @@
+# ── Large sequencing files — never commit ─────────────────────────────────────
+raw_data/
+trimmed_data/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# ── Reference genome files ────────────────────────────────────────────────────
+references/
+*.fa
+*.fa.gz
+*.fasta
+*.fasta.gz
+
+# ── Alignment files ───────────────────────────────────────────────────────────
+*.bam
+*.bam.bai
+*.sam
+*.cram
+*.crai
+
+# ── Archives ──────────────────────────────────────────────────────────────────
+*.zip
+*.tar.gz
+*.tar
+
+# ── R environment ─────────────────────────────────────────────────────────────
+.RData
+.Rhistory
+.Rproj.user/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# ── OS / editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+logs/
+
+# ── Salmon quant outputs (large, reproduce from scripts) ─────────────────────
+# Uncomment the next line to also exclude salmon_quant/
+# salmon_quant/

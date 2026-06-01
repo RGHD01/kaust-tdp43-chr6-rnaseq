@@ -1,0 +1,11 @@
+=== DESeq2 Results Summary — Chr6 TDP-43 KO vs WT ===
+Total genes tested:         715
+Significant (padj<0.05):    33
+  Upregulated in KO:        27
+  Downregulated in KO:      6
+LFC threshold applied:      |log2FC| >= 1
+
+Output files:
+  results/tables/deseq2_results_chr6.csv  — all genes
+  results/tables/deseq2_sig_chr6.csv      — significant only
+  results/tables/vst_counts_chr6.tsv      — VST-normalised counts

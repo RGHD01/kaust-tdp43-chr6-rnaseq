@@ -1,0 +1,25 @@
+name: genomics
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - fastp
+  - fastqc
+  - salmon
+  - multiqc
+  - r-base
+  - r-data.table
+  - r-readr
+  - r-dplyr
+  - bioconductor-genomicfeatures
+  - bioconductor-tximport
+  - bioconductor-txdbmaker
+  - bioconductor-deseq2
+  - matplotlib
+  - scipy
+  - pandas
+  - seaborn
+  - numpy
+  - scikit-learn
